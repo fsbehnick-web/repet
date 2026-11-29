@@ -43,5 +43,18 @@
     "ℝ — все действительные числа, ∅ — пустое множество, ∪ — объединение."
    ]
   }
+ ],
+ "related": {
+  "id": "quadratics-practice",
+  "label": "Перейти к заданиям"
+ },
+ "pageTitle": "Посмотреть страницы теории с рисунками",
+ "pageLabels": [
+  "Страница 1. Квадратные уравнения",
+  "Страница 2. Квадратные неравенства"
+ ],
+ "pages": [
+  "img/kirill/quadratics-theory-1.png",
+  "img/kirill/quadratics-theory-2.png"
  ]
 }

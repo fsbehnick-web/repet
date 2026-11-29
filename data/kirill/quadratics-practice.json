@@ -249,5 +249,9 @@
     }
    ]
   }
- ]
+ ],
+ "related": {
+  "id": "quadratics-theory",
+  "label": "Открыть теорию"
+ }
 }
