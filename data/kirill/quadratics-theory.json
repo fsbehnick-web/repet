@@ -44,10 +44,16 @@
    ]
   }
  ],
- "related": {
-  "id": "quadratics-practice",
-  "label": "Перейти к заданиям"
- },
+ "related": [
+  {
+   "id": "quadratics-practice",
+   "label": "К варианту 1"
+  },
+  {
+   "id": "quadratics-practice-2",
+   "label": "К варианту 2"
+  }
+ ],
  "pageTitle": "Посмотреть страницы теории с рисунками",
  "pageLabels": [
   "Страница 1. Квадратные уравнения",
@@ -56,5 +62,6 @@
  "pages": [
   "img/kirill/quadratics-theory-1.png",
   "img/kirill/quadratics-theory-2.png"
- ]
+ ],
+ "pdfLabel": "Скачать теорию и вариант 1 (PDF)"
 }

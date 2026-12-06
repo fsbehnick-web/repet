@@ -169,8 +169,10 @@ function material(p,m,d){
   const refresh=()=>prog(key,chk,box,d);v.append(h('h1',{textContent:d.title}));
   if(d.intro)v.append(h('p',{textContent:d.intro}));
   const links=[];
-  if(d.related&&ID.test(d.related.id))links.push(h('a',{href:'#'+p+'/'+d.related.id,textContent:d.related.label}));
-  if(d.pdf)links.push(h('a',{href:d.pdf,download:'',textContent:'Скачать теорию и задания (PDF)'}));
+  for(const item of [].concat(d.related||[])){
+    if(ID.test(item.id))links.push(h('a',{href:'#'+p+'/'+item.id,textContent:item.label}));
+  }
+  if(d.pdf)links.push(h('a',{href:d.pdf,download:'',textContent:d.pdfLabel||'Скачать теорию и задания (PDF)'}));
   if(links.length)v.append(h('nav',{className:'material-links',ariaLabel:'Материалы темы'},links));
   if(d.kind==='tasks'&&chk.length){v.append(box);refresh();
     const rs=h('button',{className:'ghost',textContent:'Сбросить прогресс'});let armed=0;
