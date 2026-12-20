@@ -66,7 +66,13 @@ const $=s=>document.querySelector(s);
 const h=(t,a={},...k)=>{const e=document.createElement(t);Object.assign(e,a);k.flat().forEach(x=>e.append(x));return e};
 const ls={get:k=>{try{return localStorage.getItem(k)}catch(e){return null}},set:(k,v)=>{try{localStorage.setItem(k,v)}catch(e){}},del:k=>{try{localStorage.removeItem(k)}catch(e){}}};
 const ID=/^[a-z0-9_-]+$/;
-const get=async p=>{const r=await fetch('data/'+p+'.json');if(!r.ok)throw 0;return r.json()};
+async function get(p){
+  const catalog=p==='index'||p.endsWith('/index');
+  const options=catalog?{cache:'no-cache'}:undefined;
+  const response=await fetch('data/'+p+'.json',options);
+  if(!response.ok)throw new Error('Не удалось загрузить '+p);
+  return response.json();
+}
 /* ---- темы ---- */
 const TH=[['Мокко','#1c1714','#cdb083'],['Терракота','#f2e6d6','#91523a'],['Алый туман','#f4f7f0','#a84d57'],['Лесной крем','#16261a','#a8c2a5'],['Бронзовая ночь','#161d35','#cfaa7a'],['Олива и вино','#47202a','#b7b886'],['Ржавчина','#eee3c8','#8a4a45'],['Мох и слоновая кость','#faf6e4','#5c6838']];
 const lum=x=>{const n=parseInt(x.slice(1),16);return((n>>16)*299+((n>>8)&255)*587+(n&255)*114)/1000};
