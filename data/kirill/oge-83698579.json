@@ -1,0 +1,28 @@
+{
+ "kind": "ref",
+ "title": "ОГЭ по математике · вариант № 83698579",
+ "sections": [],
+ "pdf": "data/kirill/oge-83698579.pdf",
+ "pdfLabel": "Скачать вариант с бланком (PDF)",
+ "pageTitle": "Задания 1–25 и бланк ответов",
+ "pages": [
+  "img/kirill/oge-83698579/page-1.png",
+  "img/kirill/oge-83698579/page-2.png",
+  "img/kirill/oge-83698579/page-3.png",
+  "img/kirill/oge-83698579/page-4.png",
+  "img/kirill/oge-83698579/page-5.png",
+  "img/kirill/oge-83698579/page-6.png",
+  "img/kirill/oge-83698579/page-7.png",
+  "img/kirill/oge-83698579/page-8.png"
+ ],
+ "pageLabels": [
+  "Задания 1–2. План маршрутов",
+  "Задания 3–6. Таблица цен",
+  "Задания 7–10",
+  "Задания 11–12. Графики функций",
+  "Задания 13–16",
+  "Задания 17–21",
+  "Задания 22–25",
+  "Бланк для записи ответов"
+ ]
+}

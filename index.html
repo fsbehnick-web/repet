@@ -193,7 +193,7 @@ function material(p,m,d){
       image.onerror=()=>link.replaceWith(h('p',{className:'dim',textContent:'Не удалось загрузить страницу. '+alt}));
       return link;
     });
-    v.append(h('details',{className:'card pg'},h('summary',{textContent:d.pageTitle||'КИМ: страницы варианта'}),previews));
+    v.append(h('details',{className:'card pg',open:d.sections.length===0},h('summary',{textContent:d.pageTitle||'КИМ: страницы варианта'}),previews));
   }
   d.sections.forEach(s=>{v.append(h('h2',{textContent:s.t}));
     if(d.kind==='tasks')s.tasks.forEach(t=>v.append(task(key,t,refresh)));
